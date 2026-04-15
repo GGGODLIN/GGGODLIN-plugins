@@ -1,0 +1,11 @@
+{
+  "name": "GGGODLIN-plugins",
+  "description": "GGGODLIN's Claude Code plugin marketplace — cross-machine sync and related tooling",
+  "plugins": [
+    {
+      "name": "sync-claude-config",
+      "source": "https://github.com/GGGODLIN/sync-claude-config.git",
+      "description": "Cross-machine Claude Code config sync — sync intent, not files"
+    }
+  ]
+}
